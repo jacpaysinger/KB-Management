@@ -1,4 +1,4 @@
-# HR Knowledge Base Management & Article Publishing
+# Knowledge Base Management & Article Publishing
 
 ## Overview
 This repository demonstrates how a Human Resources knowledge base was configured, secured, and populated with a published knowledge article in ServiceNow. The focus is on managing knowledge roles, approval workflows, user criteria, article creation, and access validation.
